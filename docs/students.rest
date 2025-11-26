@@ -1,0 +1,44 @@
+GET http://127.0.0.1:8000/api/students/
+Accept: application/json
+
+###
+GET http://127.0.0.1:8000/api/students/2
+Accept: application/json
+
+###
+POST http://127.0.0.1:8000/api/students/
+Content-Type: application/json
+
+{
+    "name": "emit",
+    "email": "emit@gmail.com",
+    "phone": "458959595",
+    "language": "Calle Falsa 123"
+
+}
+
+###
+PUT http://127.0.0.1:8000/api/students/2
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "reina",
+    "email": "reinas@gmail.com",
+    "phone": "458959595",
+    "language": "tiwanaku"
+
+}
+
+###
+PATCH http://127.0.0.1:8000/api/students/2
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "alison"
+}
+
+###
+DELETE http://127.0.0.1:8000/api/students/3
+Accept: application/json
